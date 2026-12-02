@@ -1,0 +1,4 @@
+name: Findit
+version: '${project.version}'
+main: top.mpt.huihui.findit.Findit
+api-version: '1.13'
